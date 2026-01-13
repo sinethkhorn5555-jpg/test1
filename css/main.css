@@ -1,0 +1,100 @@
+/* ===== RESET BASIC ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    padding-top: 70px; /* space for fixed navbar */
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background: #1e293b;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* ===== NAV LINKS ===== */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* underline effect */
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #38bdf8;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* ===== CARD CONTAINER ===== */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+    width: auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== CARD IMAGE ===== */
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* ===== CARD TITLE ===== */
+.card h3 {
+    margin: 6px 0;
+    font-weight: normal;
+    color: #333;
+}
+
+
